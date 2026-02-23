@@ -1,6 +1,6 @@
 import express from "express";
 import bodyParser from "body-parser";
-import viewRouter from "./blogView.js";
+import viewRouter from "./routes/views/blog.js";
 
 const app = express();
 app.use(express.static("public"));
