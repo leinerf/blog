@@ -6,10 +6,17 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-body {
+nav {
+    width: 100%;
+}
+
+div.content {
+    padding-top: 5%;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
+    height: inherit;
+    width: inherit;
 }
 
 h1,
@@ -46,7 +53,8 @@ address>span {
     text-transform: capitalize;
 }
 
-.btn {
+.btn-simple {
+    background-color: #D3D3D3;
     margin-right: 10px;
     padding: 5px 10px;
     border-style: solid;
@@ -59,9 +67,12 @@ address>span {
     text-transform: capitalize;
 }
 
+.btn-simple:hover {
+    background-color: #fefefe;
+}
+
 .edit-container {
-    height: 600px;
-    width: 80%;
+    height: 80%;
     padding: 5px 20px;
     border-style: solid;
     border-width: thin;
@@ -70,26 +81,52 @@ address>span {
 
 .edit-container>form {
     display: flex;
-    height: 100%;
+    height: 90%;
     flex-direction: column;
     justify-content: space-evenly;
 }
 
 .edit-form * {
     width: 100%;
+    padding: 5px 10px;
     border-radius: 10px;
     border-width: thin;
 }
 
+.edit-form label {
+    padding-left: 0;
+    font-size: 1.2em;
+}
+
 .edit-form input {
-    height: 50px;
+    height: 30px;
 }
 
 .edit-form>textarea {
-    width: 100%;
     height: 300px;
 }
 
 .edit-container {
-    width: 50%;
+    width: 60%;
+    min-width: 350px;
+    padding: 20px;
 }
+
+.header {
+    display: flex;
+    flex-direction: row;
+    margin: 10px 10px;
+    align-items: center;
+}
+
+.header img {
+    margin: 0 10px;
+    width: 30px;
+    height: 30px;
+}
+
+
+/* .header svg {
+    button
+
+} */

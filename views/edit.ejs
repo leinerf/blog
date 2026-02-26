@@ -1,32 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog</title>
-    <link rel="stylesheet" href="styles/base.css">
-</head>
-
-<body>
+<%- include("header.ejs"); %>
     <div class="edit-container">
+        <h1>Edit Form</h1>
         <form action="" method="post" action="/edit">
             <div class="edit-form">
+                <label for="title">Title</label>
                 <input id="edit-title" type="text" name="title" value="title">
             </div>
             <div class="edit-form">
-                <textarea id="edit-content" id="" name="body" value="body">
-                    It was a dark and stormy night...
-                </textarea>
+                <label for="body">Body</label>
+                <textarea id="edit-content" id="" name="body" value="body">It was a dark and stormy night...</textarea>
             </div>
             <div class="edit-form">
+                <label for="author">Author</label>
                 <input id="edit-author" type="text" name="author" value="author">
             </div>
             <div class="edit-form">
-                <button class="btn" type=" submit ">Save</button>
+                <button class="btn-simple" type=" submit ">Save</button>
             </div>
         </form>
     </div>
-</body>
 
-</html>
+    <%- include("footer.ejs"); %>

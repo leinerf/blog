@@ -1,14 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
+<%- include("header.ejs"); %>
+    <div class="header">
+        <h1>Posts</h1>
+        <a href="/post">
+            <img src="images/pencil-square.svg" alt="">
+        </a>
+    </div>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog</title>
-    <link rel="stylesheet" href="styles/base.css">
-</head>
-
-<body>
     <div class="posts">
         <div class="post">
             <div class="post-content">
@@ -21,10 +18,10 @@
             </div>
 
             <div class="btn-group">
-                <a class="btn" href="/edit">
+                <a class="btn-simple" href="/edit">
                     edit
                 </a>
-                <a class="btn" ref="/delete">
+                <a class="btn-simple" ref="/delete">
                     delete
                 </a>
             </div>
@@ -32,6 +29,4 @@
 
 
     </div>
-</body>
-
-</html>
+    <%- include("footer.ejs"); %>
