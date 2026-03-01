@@ -1,7 +1,9 @@
 <%- include("header.ejs"); %>
     <div class="edit-container">
-        <h1>Edit Form</h1>
-        <form action="" method="post" action="/edit">
+        <h1>
+            <%= header %>
+        </h1>
+        <form method="post" action="<%= action %>">
             <div class="edit-form">
                 <label for="title">Title</label>
                 <input id="edit-title" type="text" name="title" value="title">
